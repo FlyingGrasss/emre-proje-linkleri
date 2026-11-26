@@ -1,7 +1,7 @@
 # Starts every local app, waits for ports, opens the local test board.
 # Usage: powershell -ExecutionPolicy Bypass -File .\start-all.ps1
 $ErrorActionPreference = "Continue"
-$root = "C:\Desktop"
+$root = "C:\Desktop\not-tested"
 
 $apps = @(
   @{ name="meydan-web";   dir="$root\discord-clone";     port=3100; cmd="pnpm exec next dev -p 3100"; env=@{ APP_ORIGINS="http://localhost:3100"; COOKIE_SECURE="0"; NEXT_PUBLIC_REALTIME_PORT="4300" } },
